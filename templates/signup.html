@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Signup</h2>
+<form method="POST">
+    Username: <input type="text" name="username" required><br>
+    Password: <input type="password" name="password" required><br>
+    Weight: <input type="text" name="weight"><br>
+    Height: <input type="text" name="height"><br>
+    Body Type: <input type="text" name="body_type"><br>
+    Goal: <input type="text" name="goal"><br>
+    Age: <input type="text" name="age"><br>
+    Workout: <input type="text" name="workout"><br>
+    Activity: <input type="text" name="activity"><br>
+    <button type="submit">Signup</button>
+</form>
+{% endblock %}

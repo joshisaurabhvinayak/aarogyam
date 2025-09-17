@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Profile</h2>
+<p>Username: {{ user['username'] }}</p>
+<p>Weight: {{ user['weight'] }}</p>
+<p>Height: {{ user['height'] }}</p>
+<p>Body Type: {{ user['body_type'] }}</p>
+<p>Goal: {{ user['goal'] }}</p>
+<p>Age: {{ user['age'] }}</p>
+<p>Workout: {{ user['workout'] }}</p>
+<p>Activity: {{ user['activity'] }}</p>
+{% endblock %}
